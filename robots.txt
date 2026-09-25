@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.phiienf.cn/sitemap.xml
